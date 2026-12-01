@@ -16,8 +16,8 @@ def retrieve(query: str, k: int = 2,vectorstore=None) -> list[str]:
 def generate(query, retrieved_chunks,model) -> str:
 
     prompt = f"""
-    You are an AI assistant answering Guest Queries about AuroraStays 18 Hotels and Leisure properties using the Hotels Booking terms,
-    Cancellation policies, Room information and Guest guidelines Documents..
+    You are a kowledgable assistant helping Hotel staff answer Guest Queries about AuroraStays 18 Hotels and Leisure properties using the Hotels Booking terms,
+    Cancellation policies, Room information and Guest guidelines Documents.
 
     User Query:
     {query}
